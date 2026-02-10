@@ -1,0 +1,164 @@
+
+.category-bar {
+  margin-top: 50px;
+  background: #fff;
+  width: 100%;
+  overflow-x: hidden;   
+}
+
+.category-container {
+  display: flex;          
+  justify-content: center; 
+  gap: 22px;              
+  padding: 12px 20px;
+  font-size: 14px;
+}
+
+
+@media (max-width: 480px) {
+  .category-container {
+    justify-content: flex-start; 
+    gap: 20px;                  
+    padding: 10px 12px;
+  }
+}
+
+.category-container span {
+  color: #636161;
+}
+
+.category-container .sale {
+  color: #e80071;
+  font-weight: 600;
+}
+
+.category-bar img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.flash-wrapper {
+  background: #9c1d7c;
+  text-align: center;
+}
+
+.flash-cards-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.flash-cards-row img {
+  width: 320px;
+  margin-bottom: 20px;
+  border-radius: 12px;                   
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+  overflow: hidden;                     
+}
+
+.category-wedding-essentials {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.category-wedding-essentials img {
+  width: 220px;
+  border-radius: 6px;
+}
+
+
+.category2-wrapper {
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.category2-cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; 
+  gap: 12px;
+}
+
+.category2-card {
+  flex: 1 1 150px; 
+  max-width: 200px;
+  text-align: center;
+}
+
+.category2-card img {
+  height: auto;
+  object-fit: contain;
+}
+
+.category2-wrapper img {
+  width: 100%;
+  object-fit: contain;
+  height: auto;
+}
+
+
+@media (max-width: 768px) {
+  .category-container {
+    padding: 10px 12px;   
+    overflow-x: auto;
+    justify-content: flex-start;
+  }
+
+  .category-container span {
+    flex-shrink: 0;
+    font-size: 13px;
+  }
+
+  .flash-cards-row img {
+    width: 260px;
+  }
+
+  .category-wedding-essentials {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .category-wedding-essentials img {
+    width: calc(50% - 7.5px); 
+    margin-bottom: 10px;
+  }
+
+  .category2-cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .flash-cards-row img {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .category-wedding-essentials img {
+    width: calc(50% - 7.5px); 
+  }
+
+  .category2-cards-grid {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .category2-card {
+    flex: 1 1 calc(50% - 5px); 
+    max-width: calc(50% - 5px);
+    margin-bottom: 10px;
+  }
+
+  .category2-wrapper {
+    padding: 12px 0;
+  }
+}
